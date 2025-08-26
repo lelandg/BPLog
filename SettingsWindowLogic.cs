@@ -19,11 +19,13 @@ namespace BPLog
 
     public partial class SettingsWindow : Window
     {
+        private readonly MainViewModel _viewModel;
         private const string SettingsFilePath = "settings.json"; // Define the path to your settings file
 
-        public SettingsWindow()
+        public SettingsWindow(MainViewModel viewModel)
         {
             InitializeComponent();
+            _viewModel = viewModel;
         }
 
         // Event: When the window is loaded

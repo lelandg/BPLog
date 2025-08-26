@@ -82,7 +82,7 @@
             </StackPanel>
             <Button Content="_Add Record" Width="150" Height="30" Margin="5" Click="AddRecordButton_Click"/>
             <!-- Example: Adding a Button in MainWindow.xaml -->
-            <Button Content="Settings" Width="100" Click="SettingsButton_Click" Margin="5" HorizontalAlignment="Right"/>
+            <Button Content="Settin_gs" Width="100" Click="SettingsButton_Click" Margin="5" HorizontalAlignment="Right"/>
 
             <!-- Or Example: Adding a MenuItem in MainWindow.xaml -->
             <!-- <Menu> -->
